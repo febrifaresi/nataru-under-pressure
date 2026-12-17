@@ -1,0 +1,69 @@
+series_id,effect,estimate,lo90,hi90,p_value,label,market,group
+id_dom_dep_total,ramadan,-0.14332667681365155,-0.21952404732568304,-0.059690205515678746,0.00630264035104905,"Domestic departures, all airports",Indonesia,Domestic air
+id_dom_dep_total,lebaran_pre,-0.0386675343449545,-0.08207081028463595,0.006788017939572549,0.16031962718288095,"Domestic departures, all airports",Indonesia,Domestic air
+id_dom_dep_total,lebaran_post,0.20275879893222726,0.1333088747104391,0.27646466086176913,3.2954226156735677e-07,"Domestic departures, all airports",Indonesia,Domestic air
+id_dom_dep_total,cny,-0.01425189458704611,-0.06131992472857187,0.0351762575169736,0.6293916916358623,"Domestic departures, all airports",Indonesia,Domestic air
+id_dom_dep_total,adha,-0.021100871186730454,-0.06534123219531142,0.02523352628690892,0.44814083326508314,"Domestic departures, all airports",Indonesia,Domestic air
+id_dom_dep_total,jobs_index_elasticity,0.3158189283117859,0.017904859689149455,0.6137329969344223,0.0812095717348247,"Domestic departures, all airports",Indonesia,Domestic air
+id_dom_dep_total,n_obs,51.0,,,,"Domestic departures, all airports",Indonesia,Domestic air
+id_rail_longdist_java,ramadan,-0.11493818568065903,-0.16573765945642904,-0.061045456449759936,0.000679701314191821,"Intercity and regional rail, Java (excl. Jakarta commuter)",Indonesia,Rail
+id_rail_longdist_java,lebaran_pre,0.01740685864739177,-0.014532935671072562,0.0503818478475851,0.3735103234338917,"Intercity and regional rail, Java (excl. Jakarta commuter)",Indonesia,Rail
+id_rail_longdist_java,lebaran_post,0.22337209928134058,0.13720131915386147,0.31607242103237604,5.619781994863096e-06,"Intercity and regional rail, Java (excl. Jakarta commuter)",Indonesia,Rail
+id_rail_longdist_java,cny,0.02452505024888037,-0.0034737922722534354,0.05331056067342112,0.15035342548968073,"Intercity and regional rail, Java (excl. Jakarta commuter)",Indonesia,Rail
+id_rail_longdist_java,adha,0.03662101006785285,-0.05934919749346346,0.14238260962588,0.542556569944399,"Intercity and regional rail, Java (excl. Jakarta commuter)",Indonesia,Rail
+id_rail_longdist_java,jobs_index_elasticity,0.1410134615889175,-0.1108671560318342,0.39289407920966923,0.35712410876756473,"Intercity and regional rail, Java (excl. Jakarta commuter)",Indonesia,Rail
+id_rail_longdist_java,n_obs,62.0,,,,"Intercity and regional rail, Java (excl. Jakarta commuter)",Indonesia,Rail
+id_rail_outside_java,ramadan,-0.12587237140802035,-0.1746785207779939,-0.07418002523317314,0.00011740893475692471,"Rail outside Java (Sumatra, Sulawesi)",Indonesia,Rail
+id_rail_outside_java,lebaran_pre,-0.029345760390707343,-0.0694201840749757,0.012454425454037136,0.24524400839973237,"Rail outside Java (Sumatra, Sulawesi)",Indonesia,Rail
+id_rail_outside_java,lebaran_post,0.20094791888811359,0.09872816477687088,0.31267764868354647,0.0007097837614136047,"Rail outside Java (Sumatra, Sulawesi)",Indonesia,Rail
+id_rail_outside_java,cny,0.0202360852448024,-0.044478986179682184,0.0893341481565508,0.6150693826423763,"Rail outside Java (Sumatra, Sulawesi)",Indonesia,Rail
+id_rail_outside_java,adha,0.02268981810173264,-0.05617347548753093,0.10814269029916151,0.6456081745007154,"Rail outside Java (Sumatra, Sulawesi)",Indonesia,Rail
+id_rail_outside_java,jobs_index_elasticity,0.2506094002765064,-0.14349009924230494,0.6447088997953178,0.29557543706033707,"Rail outside Java (Sumatra, Sulawesi)",Indonesia,Rail
+id_rail_outside_java,n_obs,62.0,,,,"Rail outside Java (Sumatra, Sulawesi)",Indonesia,Rail
+id_sea_dep_5ports,ramadan,-0.10422075822615957,-0.3477186096096829,0.2301752921584319,0.5682064215311445,"Inter-island ship departures, 5 main ports",Indonesia,Sea
+id_sea_dep_5ports,lebaran_pre,0.042578146335466575,-0.1260909454648546,0.24380126922301348,0.6975450688878522,"Inter-island ship departures, 5 main ports",Indonesia,Sea
+id_sea_dep_5ports,lebaran_post,0.12084642474735575,-0.142948856229137,0.4658363354390519,0.4843639382221009,"Inter-island ship departures, 5 main ports",Indonesia,Sea
+id_sea_dep_5ports,cny,0.07919345176430823,-0.04420964761535468,0.21852925531755182,0.30190093827256026,"Inter-island ship departures, 5 main ports",Indonesia,Sea
+id_sea_dep_5ports,adha,-0.29230175967338246,-0.5410181137573243,0.09119077325980901,0.18906677573905695,"Inter-island ship departures, 5 main ports",Indonesia,Sea
+id_sea_dep_5ports,jobs_index_elasticity,-1.3387468856434512,-2.7860636782537704,0.10856990696686797,0.12814304481762717,"Inter-island ship departures, 5 main ports",Indonesia,Sea
+id_sea_dep_5ports,n_obs,51.0,,,,"Inter-island ship departures, 5 main ports",Indonesia,Sea
+id_trips_domestic,ramadan,-0.08107774300643981,-0.16302540439067897,0.00889336286652609,0.13650335600341393,"Domestic tourist trips, all modes",Indonesia,Domestic tourism
+id_trips_domestic,lebaran_pre,-0.06864166992812394,-0.22231574405991,0.1153991255046022,0.5165622457668284,"Domestic tourist trips, all modes",Indonesia,Domestic tourism
+id_trips_domestic,lebaran_post,0.38824742192525186,0.20805600364883609,0.5953158617324545,0.00010400571212717145,"Domestic tourist trips, all modes",Indonesia,Domestic tourism
+id_trips_domestic,cny,0.004519370989290016,-0.03236554427525574,0.04281028928113984,0.8428409396016492,"Domestic tourist trips, all modes",Indonesia,Domestic tourism
+id_trips_domestic,adha,0.02722287386962697,-0.1507017324526128,0.24242197696712087,0.8163268102256067,"Domestic tourist trips, all modes",Indonesia,Domestic tourism
+id_trips_domestic,jobs_index_elasticity,-0.38152125567033296,-0.8940369964668682,0.13099448512620232,0.2207849284545117,"Domestic tourist trips, all modes",Indonesia,Domestic tourism
+id_trips_domestic,n_obs,29.0,,,,"Domestic tourist trips, all modes",Indonesia,Domestic tourism
+id_hotel_occ,ramadan,-0.10216398251324593,-0.15282773554487733,-0.04847036651401485,0.002274288024940418,"Star-hotel room occupancy, national",Indonesia,Hotels
+id_hotel_occ,lebaran_pre,-0.14827289696888057,-0.17053071076252238,-0.12541782143052987,2.0822951051266466e-23,"Star-hotel room occupancy, national",Indonesia,Hotels
+id_hotel_occ,lebaran_post,0.0637113683158721,0.0026160793817122615,0.1285295521912843,0.08588688929238739,"Star-hotel room occupancy, national",Indonesia,Hotels
+id_hotel_occ,cny,-0.014024845631994994,-0.03642290396788605,0.008893848799631218,0.3120019469737446,"Star-hotel room occupancy, national",Indonesia,Hotels
+id_hotel_occ,adha,-0.015346844059199878,-0.1127115841902719,0.09270201236582822,0.8069787081765074,"Star-hotel room occupancy, national",Indonesia,Hotels
+id_hotel_occ,jobs_index_elasticity,0.310414004032955,0.09530407250223999,0.52552393556367,0.017615474381891143,"Star-hotel room occupancy, national",Indonesia,Hotels
+id_hotel_occ,n_obs,51.0,,,,"Star-hotel room occupancy, national",Indonesia,Hotels
+id_intl_dep_total,ramadan,-0.11479903652782103,-0.2006326038610637,-0.019748929569950235,0.04923733391890527,"International departures, 4 main airports + others",Indonesia,International air
+id_intl_dep_total,lebaran_pre,-0.00043615488795486937,-0.06330164842559073,0.06664848803868959,0.9911862013178913,"International departures, 4 main airports + others",Indonesia,International air
+id_intl_dep_total,lebaran_post,0.0023275196288501812,-0.11756877599272679,0.13851417455854032,0.9760545118681333,"International departures, 4 main airports + others",Indonesia,International air
+id_intl_dep_total,cny,0.030499435427619036,-0.003690366096130361,0.06586250928403983,0.14302558963369486,"International departures, 4 main airports + others",Indonesia,International air
+id_intl_dep_total,adha,-0.027240754742636798,-0.1035841039174471,0.055604383377123534,0.5783314087407081,"International departures, 4 main airports + others",Indonesia,International air
+id_intl_dep_total,jobs_index_elasticity,0.10332995802757863,-0.38752755453281573,0.594187470587973,0.7291498773408466,"International departures, 4 main airports + others",Indonesia,International air
+id_intl_dep_total,n_obs,51.0,,,,"International departures, 4 main airports + others",Indonesia,International air
+sg_visitors_air_id,ramadan,-0.009368059338701948,-0.2419259720447394,0.29453273119691437,0.9538584229629705,Visitors by air from Indonesia,Singapore,Inbound visitors
+sg_visitors_air_id,lebaran_pre,-0.012069506513014592,-0.16318392500169843,0.16633354583134582,0.904233181980307,Visitors by air from Indonesia,Singapore,Inbound visitors
+sg_visitors_air_id,lebaran_post,0.29135292334423074,0.06581531921453038,0.5646166296977693,0.02844799603456917,Visitors by air from Indonesia,Singapore,Inbound visitors
+sg_visitors_air_id,cny,-0.04567001549375067,-0.09765564447121206,0.009310596057296582,0.16984281362640385,Visitors by air from Indonesia,Singapore,Inbound visitors
+sg_visitors_air_id,adha,-0.016804406216380803,-0.17095082332269837,0.1660026966190338,0.8701513634495881,Visitors by air from Indonesia,Singapore,Inbound visitors
+sg_visitors_air_id,jobs_index_elasticity,0.10265665582301739,-0.7292818603951019,0.9345951720411367,0.8391616637163724,Visitors by air from Indonesia,Singapore,Inbound visitors
+sg_visitors_air_id,n_obs,62.0,,,,Visitors by air from Indonesia,Singapore,Inbound visitors
+sg_outbound_air,ramadan,0.014194206459187583,-0.1118154493794061,0.15808126553955823,0.8612811879520685,Singapore residents' departures by air,Singapore,Outbound residents
+sg_outbound_air,lebaran_pre,-0.047941902950045565,-0.15316790097362248,0.07035930877030568,0.4902205972470822,Singapore residents' departures by air,Singapore,Outbound residents
+sg_outbound_air,lebaran_post,-0.005380538369906075,-0.14413756708095252,0.15587252740991459,0.9529027535788276,Singapore residents' departures by air,Singapore,Outbound residents
+sg_outbound_air,cny,0.12581542085425235,0.08142196825937359,0.17203126904598207,1.2646091662493777e-06,Singapore residents' departures by air,Singapore,Outbound residents
+sg_outbound_air,adha,0.04648265740188635,-0.04588596296428772,0.14779356526951873,0.41866244288513266,Singapore residents' departures by air,Singapore,Outbound residents
+sg_outbound_air,n_obs,72.0,,,,Singapore residents' departures by air,Singapore,Outbound residents
+sg_changi_pax,ramadan,0.013909584648268778,-0.06782807443536185,0.1028144247306459,0.7869076480775713,Changi passengers (arr + dep + transit),Singapore,Hub traffic
+sg_changi_pax,lebaran_pre,-0.033598561872981325,-0.08693416086987607,0.022852569431055358,0.32208074172433876,Changi passengers (arr + dep + transit),Singapore,Hub traffic
+sg_changi_pax,lebaran_post,0.0485682889932272,-0.04527180147436885,0.1516319077828792,0.4053802472949062,Changi passengers (arr + dep + transit),Singapore,Hub traffic
+sg_changi_pax,cny,0.05802732043257735,0.028022682200760058,0.08890769645793724,0.0012597132214972624,Changi passengers (arr + dep + transit),Singapore,Hub traffic
+sg_changi_pax,adha,-0.005812289185425467,-0.09965309455186676,0.0978092981202165,0.9229578392076564,Changi passengers (arr + dep + transit),Singapore,Hub traffic
+sg_changi_pax,n_obs,72.0,,,,Changi passengers (arr + dep + transit),Singapore,Hub traffic

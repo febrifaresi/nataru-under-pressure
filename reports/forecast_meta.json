@@ -1,0 +1,13 @@
+{
+  "made_on": "2026-12-17",
+  "origin": "2026-10",
+  "jobs_index_last": {
+    "period": "2026-11-01",
+    "value": 103.7
+  },
+  "scenarios": {
+    "Jobs index recovers to 108": 108.0,
+    "Jobs index holds at Nov 2026 level": null,
+    "Jobs index falls to 99": 99.0
+  }
+}

@@ -1,0 +1,70 @@
+series_id,market,group,kind,unit,label,first,last,n
+gl_brent,Global,Macro,macro,USD/bbl,Brent crude oil,2010-01-01,2026-10-01,202
+gl_jetfuel,Global,Macro,macro,USD/gal,US Gulf Coast jet fuel,2010-01-01,2026-08-01,200
+id_dom_dep_cgk,Indonesia,Domestic air,demand,passengers,"Domestic departures, Jakarta CGK",2017-01-01,2026-10-01,118
+id_dom_dep_dps,Indonesia,Domestic air,demand,passengers,"Domestic departures, Bali DPS",2017-01-01,2026-10-01,118
+id_dom_dep_kno,Indonesia,Domestic air,demand,passengers,"Domestic departures, Medan KNO",2017-01-01,2026-10-01,118
+id_dom_dep_sub,Indonesia,Domestic air,demand,passengers,"Domestic departures, Surabaya SUB",2017-01-01,2026-10-01,118
+id_dom_dep_total,Indonesia,Domestic air,demand,passengers,"Domestic departures, all airports",2017-01-01,2026-10-01,118
+id_dom_dep_upg,Indonesia,Domestic air,demand,passengers,"Domestic departures, Makassar UPG",2017-01-01,2026-10-01,118
+id_trips_domestic,Indonesia,Domestic tourism,demand,trips,"Domestic tourist trips, all modes",2019-01-01,2026-10-01,94
+id_trips_to_bali,Indonesia,Domestic tourism,demand,trips,Domestic tourist trips to Bali,2019-01-01,2026-10-01,94
+id_trips_to_central_java,Indonesia,Domestic tourism,demand,trips,Domestic tourist trips to Central Java,2019-01-01,2026-10-01,94
+id_trips_to_east_java,Indonesia,Domestic tourism,demand,trips,Domestic tourist trips to East Java,2019-01-01,2026-10-01,94
+id_trips_to_yogyakarta,Indonesia,Domestic tourism,demand,trips,Domestic tourist trips to Yogyakarta,2019-01-01,2026-10-01,94
+id_hotel_occ,Indonesia,Hotels,occupancy,percent,"Star-hotel room occupancy, national",2017-01-01,2026-10-01,118
+id_hotel_occ_bali,Indonesia,Hotels,occupancy,percent,"Star-hotel room occupancy, Bali",2017-01-01,2026-10-01,118
+id_cci,Indonesia,Household finances,macro,index,Consumer confidence index (BI),2012-01-01,2026-11-01,164
+id_cci_durables,Indonesia,Household finances,macro,index,Durable goods purchase index (BI),2012-01-01,2026-11-01,164
+id_cci_high,Indonesia,Household finances,macro,index,"Consumer confidence, spending >Rp5m/month (BI)",2012-01-01,2026-11-01,164
+id_cci_income_now,Indonesia,Household finances,macro,index,Current income index (BI),2012-01-01,2026-11-01,164
+id_cci_jobs_now,Indonesia,Household finances,macro,index,Job availability index (BI),2012-01-01,2026-11-01,164
+id_cci_low,Indonesia,Household finances,macro,index,"Consumer confidence, spending Rp1-2m/month (BI)",2012-01-01,2026-11-01,164
+id_cci_lowmid,Indonesia,Household finances,macro,index,"Consumer confidence, spending Rp2.1-3m/month (BI)",2012-01-01,2026-11-01,164
+id_cci_mid,Indonesia,Household finances,macro,index,"Consumer confidence, spending Rp3.1-4m/month (BI)",2012-01-01,2026-11-01,164
+id_cci_uppermid,Indonesia,Household finances,macro,index,"Consumer confidence, spending Rp4.1-5m/month (BI)",2012-01-01,2026-11-01,164
+id_saving_share,Indonesia,Household finances,macro,percent,Share of income saved (BI),2012-01-01,2026-11-01,161
+id_saving_share_low,Indonesia,Household finances,macro,percent,"Share of income saved, spending Rp1-2m (BI)",2012-01-01,2026-11-01,161
+id_inbound_au,Indonesia,Inbound visitors,demand,visits,Visitors from Australia,2017-01-01,2026-10-01,118
+id_inbound_cn,Indonesia,Inbound visitors,demand,visits,Visitors from China,2017-01-01,2026-10-01,118
+id_inbound_mideast,Indonesia,Inbound visitors,demand,visits,Visitors from the Middle East,2017-01-01,2026-10-01,118
+id_inbound_my,Indonesia,Inbound visitors,demand,visits,Visitors from Malaysia,2017-01-01,2026-10-01,118
+id_inbound_sg,Indonesia,Inbound visitors,demand,visits,Visitors from Singapore,2017-01-01,2026-10-01,118
+id_inbound_total,Indonesia,Inbound visitors,demand,visits,"Foreign visitor arrivals, all passports",2017-01-01,2026-10-01,118
+id_intl_arr_total,Indonesia,International air,demand,passengers,International arrivals,2017-01-01,2026-10-01,118
+id_intl_dep_cgk,Indonesia,International air,demand,passengers,"International departures, Jakarta CGK",2017-01-01,2026-10-01,118
+id_intl_dep_dps,Indonesia,International air,demand,passengers,"International departures, Bali DPS",2017-01-01,2026-10-01,118
+id_intl_dep_total,Indonesia,International air,demand,passengers,"International departures, 4 main airports + others",2017-01-01,2026-10-01,118
+id_consumer_conf,Indonesia,Macro,macro,"index, normal=100","Consumer confidence (OECD), Indonesia",2010-01-01,2023-12-01,168
+id_usdidr,Indonesia,Macro,macro,IDR per USD,Rupiah per US dollar,2010-01-01,2026-11-01,203
+id_outbound_air,Indonesia,Outbound residents,demand,trips,Indonesian residents' trips abroad by air,2022-01-01,2026-10-01,58
+id_rail_commuter_jkt,Indonesia,Rail,demand,passengers,Jakarta commuter rail (KRL),2015-01-01,2026-10-01,142
+id_rail_longdist_java,Indonesia,Rail,demand,passengers,"Intercity and regional rail, Java (excl. Jakarta commuter)",2015-01-01,2026-10-01,142
+id_rail_outside_java,Indonesia,Rail,demand,passengers,"Rail outside Java (Sumatra, Sulawesi)",2015-01-01,2026-10-01,142
+id_rail_total,Indonesia,Rail,demand,passengers,All rail passengers,2015-01-01,2026-10-01,142
+id_sea_dep_5ports,Indonesia,Sea,demand,passengers,"Inter-island ship departures, 5 main ports",2017-01-01,2026-10-01,118
+sg_changi_movements,Singapore,Hub traffic,capacity,flights,Changi aircraft movements,2010-01-01,2026-10-01,202
+sg_changi_pax,Singapore,Hub traffic,demand,passengers,Changi passengers (arr + dep + transit),2010-01-01,2026-10-01,202
+sg_changi_transit,Singapore,Hub traffic,demand,passengers,Changi transit passengers,2010-01-01,2026-10-01,202
+sg_visitors_air_ae,Singapore,Inbound visitors,demand,visitors,Visitors by air from the UAE,2016-01-01,2026-10-01,122
+sg_visitors_air_cn,Singapore,Inbound visitors,demand,visitors,Visitors by air from China,2016-01-01,2026-10-01,128
+sg_visitors_air_id,Singapore,Inbound visitors,demand,visitors,Visitors by air from Indonesia,2016-01-01,2026-10-01,130
+sg_visitors_air_in,Singapore,Inbound visitors,demand,visitors,Visitors by air from India,2016-01-01,2026-10-01,127
+sg_visitors_air_my,Singapore,Inbound visitors,demand,visitors,Visitors by air from Malaysia,2016-01-01,2026-10-01,128
+sg_visitors_air_ph,Singapore,Inbound visitors,demand,visitors,Visitors by air from the Philippines,2016-01-01,2026-10-01,128
+sg_visitors_air_th,Singapore,Inbound visitors,demand,visitors,Visitors by air from Thailand,2016-01-01,2026-10-01,127
+sg_visitors_air_total,Singapore,Inbound visitors,demand,visitors,"Visitor arrivals by air, all markets",2016-01-01,2026-10-01,130
+sg_visitors_air_vn,Singapore,Inbound visitors,demand,visitors,Visitors by air from Vietnam,2016-01-01,2026-10-01,126
+sg_usdsgd,Singapore,Macro,macro,SGD per USD,Singapore dollar per US dollar,2010-01-01,2026-11-01,203
+sg_outbound_air,Singapore,Outbound residents,demand,departures,Singapore residents' departures by air,2011-01-01,2026-10-01,190
+sg_cpi_airfares,Singapore,Prices,price,index 2024=100,CPI airfares,2015-01-01,2026-10-01,142
+sg_cpi_all,Singapore,Prices,price,index 2024=100,CPI all items,2010-01-01,2026-10-01,202
+sg_cpi_package,Singapore,Prices,price,index 2024=100,CPI package holidays,2015-01-01,2026-10-01,142
+us_load_factor,United States,Domestic air,occupancy,percent,Airline load factor,2010-01-01,2026-08-01,200
+us_rpm,United States,Domestic air,demand,thousand RPM,Airline revenue passenger miles,2010-01-01,2026-08-01,200
+us_tsa,United States,Domestic air,demand,travelers,TSA checkpoint travelers (monthly sum),2019-01-01,2026-11-01,95
+us_real_pce,United States,Macro,macro,bn 2017 USD,Real personal consumption,2010-01-01,2026-10-01,202
+us_sentiment,United States,Macro,macro,index 1966Q1=100,University of Michigan consumer sentiment,2010-01-01,2026-10-01,202
+us_unemployment,United States,Macro,macro,percent,Unemployment rate,2010-01-01,2026-11-01,202
+us_cpi_airfare,United States,Prices,price,index 1982-84=100,CPI airline fares (NSA),2010-01-01,2026-11-01,202
+us_cpi_all,United States,Prices,price,index 1982-84=100,CPI all items,2010-01-01,2026-11-01,202
