@@ -4,9 +4,11 @@ Does a weaker economy stop people in Southeast Asia from travelling at Christmas
 
 An end-to-end data science project across **every public transport mode**, not one airline: flights, trains, ships, domestic tourist trips and hotels in Indonesia, compared with Singapore, linked to how households say they are doing, plus a forecast for Nataru 2026/27 **frozen before any of its data exist**.
 
-> Status: **in progress**. Pipeline, analysis, forecast, notebooks, dashboard and deck are done; deployment is next.
->
-> **Deck:** [`deck/Nataru Under Pressure.pdf`](deck/Nataru%20Under%20Pressure.pdf)
+**Live dashboard:** https://nataru-under-pressure.streamlit.app
+
+**Deck:** [`deck/Nataru Under Pressure.pdf`](deck/Nataru%20Under%20Pressure.pdf)
+
+> Status: **complete**. Pipeline, analysis, forecast, notebooks, dashboard and deck are done. The frozen forecast is scored in early February 2027, when BPS publishes December.
 
 **Start here:** the three notebooks in [`notebooks/`](notebooks/): `01_data`, `02_nataru_and_the_economy`, `03_forecast_nataru_2026`.
 
